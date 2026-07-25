@@ -25,8 +25,8 @@ resource "aws_route_table" "public-rt" {
 # }
 
 resource "aws_route_table_association" "public-rt-assc" {
-  subnet_id      = var.public_subnets[0]
-  route_table_id = aws_route_table.public-rt.id
-  
-}
+  count = length(var.public_subnets)
 
+  subnet_id      = var.public_subnets[count.index]
+  route_table_id = aws_route_table.public-rt.id
+}

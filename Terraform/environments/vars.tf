@@ -32,7 +32,7 @@ variable "azs" {
 
 variable "public_subnets" {
   description = "pubilc subnets"
-  type = list(string)
+  type        = list(string)
 
 }
 
@@ -81,7 +81,7 @@ variable "key_name" {
 variable "instances" {
   type = map(object({
     instance_type = string
-    user_data = string 
+    user_data     = string
   }))
 }
 

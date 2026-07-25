@@ -7,3 +7,4 @@ output "public_subnets" {
 #   value = aws_subnet.private_subnets[*].id
   
 # }
+

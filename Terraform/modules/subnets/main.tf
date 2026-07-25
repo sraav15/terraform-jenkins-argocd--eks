@@ -7,6 +7,12 @@ resource "aws_subnet" "public_subnets" {
 
   tags = {
     Name = "public-${var.azs[count.index]}"
+
+    # Required for EKS
+    "kubernetes.io/role/elb" = "1"
+
+    # Replace with your EKS cluster name
+    "kubernetes.io/cluster/ultimate-eks" = "shared"
   }
 }
 

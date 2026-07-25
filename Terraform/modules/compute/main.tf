@@ -9,6 +9,12 @@ resource "aws_instance""app_instances" {
     vpc_security_group_ids = var.vpc_sg_id
     iam_instance_profile = var.iam_instance_profile
     
+      lifecycle {
+    ignore_changes = [
+      ami
+    ]
+  }
+
   tags = {
     Name = var.instance_name
   }

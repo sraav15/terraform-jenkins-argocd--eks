@@ -4,6 +4,6 @@ module "sg" {
 
   name_appsg      = var.name_appsg
   cidr_ipv4_appsg = var.cidr_ipv4_appsg
-  
-  
+
+
 }
