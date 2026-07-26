@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: spring-boot-app
-        image: abhishekf5/ultimate-cicd:9
+        image: 884234864409.dkr.ecr.us-east-1.amazonaws.com/ultimate-cicd:13
         ports:
         - containerPort: 8080
