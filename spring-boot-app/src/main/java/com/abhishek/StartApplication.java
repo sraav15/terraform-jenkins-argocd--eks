@@ -12,7 +12,7 @@ public class StartApplication {
 
     @GetMapping("/")
     public String index(final Model model) {
-    model.addAttribute("title", "Version 3 - Spring Boot CI/CD Pipeline using Jenkins");
+    model.addAttribute("title", "Version 4 - Spring Boot CI/CD Pipeline using Jenkins");
     model.addAttribute("msg", "Application automatically deployed to AWS EKS using ArgoCD GitOps");
     return "index";
 }
