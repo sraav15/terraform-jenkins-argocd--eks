@@ -15,6 +15,19 @@ module "eks" {
 
   enable_cluster_creator_admin_permissions = true
 
+ node_security_group_additional_rules = {
+
+    ingress_nodeport = {
+      description = "Allow NodePort traffic"
+      protocol    = "tcp"
+      from_port   = 30000
+      to_port     = 32767
+      type        = "ingress"
+      cidr_blocks = ["0.0.0.0/0"]
+    }
+
+  }
+
 
   eks_managed_node_groups = {
 

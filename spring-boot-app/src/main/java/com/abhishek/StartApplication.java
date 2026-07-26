@@ -12,11 +12,10 @@ public class StartApplication {
 
     @GetMapping("/")
     public String index(final Model model) {
-        model.addAttribute("title", "I have successfuly built a sprint boot application using Maven");
-        model.addAttribute("msg", "This application is deployed on to Kubernetes using Argo CD");
-        return "index";
-    }
-
+    model.addAttribute("title", "Version 2 - Spring Boot CI/CD Pipeline using Jenkins");
+    model.addAttribute("msg", "Application automatically deployed to AWS EKS using ArgoCD GitOps");
+    return "index";
+}
     public static void main(String[] args) {
         SpringApplication.run(StartApplication.class, args);
     }
